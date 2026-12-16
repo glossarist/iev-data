@@ -16,7 +16,7 @@ jobs:
         ruby_version: [2.7, 3.1]
 
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
 
       - uses: ruby/setup-ruby@v1
         with:
@@ -39,10 +39,10 @@ jobs:
         ruby_version: [2.7, 3.1]
 
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
 
       - name: Cache Relaton DB
-        uses: actions/cache@v2
+        uses: actions/cache@v6
         with:
           path: db
           key: relaton-test-xlsx2yaml
@@ -68,7 +68,7 @@ jobs:
         ruby_version: [2.7, 3.1]
 
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
 
       - uses: ruby/setup-ruby@v1
         with:
@@ -91,10 +91,10 @@ jobs:
         ruby_version: [2.7, 3.1]
 
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
 
       - name: Cache Relaton DB
-        uses: actions/cache@v2
+        uses: actions/cache@v6
         with:
           path: db
           key: relaton-test-db2yaml
